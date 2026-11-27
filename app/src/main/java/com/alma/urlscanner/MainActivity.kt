@@ -138,7 +138,7 @@ class MainActivity : Activity() {
         output = TextView(this).apply {
             text = "Belum ada hasil"; textSize = 13f; typeface = Typeface.MONOSPACE
             setTextColor(0xFF101828.toInt()); setPadding(dp(12), dp(12), dp(12), dp(12))
-            setBackgroundColor(0xFFFFFFFF.toInt()); textIsSelectable = true
+            setBackgroundColor(0xFFFFFFFF.toInt()); setTextIsSelectable(true)
         }
         content.addView(output, matchWrap())
         val foot = TextView(this).apply {
